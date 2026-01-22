@@ -1,0 +1,73 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Noto Sans CJK SC";
+}
+body{
+    background-image:linear-gradient(rgba(4, 9, 30, 0.7),rgba(4, 9, 30, 0.7)),url("../images/kolamu.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+}
+nav{
+    display: flex;
+    justify-content: right;
+}
+nav ul li{
+
+    list-style-type: none;
+    display: inline-block;
+    padding: 20px 30px 80% 10px;
+
+}
+.head{
+    display: flex;
+    justify-content: left;
+    padding: 20px 900px 80% 20px;
+    color: white;
+    font-size: 20px;
+
+}
+nav ul li,a{
+    color: white;
+    text-decoration: none;
+
+}
+nav ul li a:hover{
+text-decoration: underline darkred;
+    transition: 2s;
+}
+nav ul li .home{
+    color: red;
+}
+nav ul li .get-started{
+    background-color: orangered;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+.things{
+    width: 90%;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+.h1{
+    font-size: 35px;
+}
+.develop{
+    color: red;
+    text-decoration: underline;
+}
+i{
+
+    margin: 17px 11px;
+    font-size: 15px;
+}
+.get-started:hover{
+    background-color: transparent;
+}
